@@ -1,0 +1,115 @@
+
+ALPE.ARCONDICIONADO <alpearcondicionado@gmail.com>
+07:54 (há 56 minutos)
+para mim
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALPE.ar condicionado & climatização</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; }
+        header { background: #007BFF; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; font-weight: bold; }
+        .hero { text-align: center; padding: 60px 20px; background: url('https://source.unsplash.com/1600x600/?air-conditioner') center/cover; color: white; }
+        .hero h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .hero p { font-size: 1.2em; margin-bottom: 20px; }
+        .hero a { background: #FFC107; padding: 10px 20px; color: black; text-decoration: none; font-weight: bold; border-radius: 5px; }
+        section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+        h2 { text-align: center; margin-bottom: 20px; color: #007BFF; }
+        .services, .contact { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .service, .contact-info { background: #f5f5f5; padding: 20px; border-radius: 8px; flex: 1; min-width: 250px; }
+        footer { background: #333; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+        form input, form textarea { width: 100%; padding: 10px; margin: 5px 0; border-radius: 5px; border: 1px solid #ccc; }
+        form button { background: #007BFF; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+       
+        /* Botão Flutuante WhatsApp */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            text-decoration: none;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        .whatsapp-btn:hover {
+            background: #20b358;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ALPE.ar condicionado & climatização</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h1>Instalação Profissional de Climatização</h1>
+    <p>Conforto, eficiência e qualidade para seu ambiente residencial ou comercial.</p>
+    <a href="#contato">Peça um Orçamento Agora</a>
+</section>
+
+<section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="services">
+        <div class="service">Instalação de Ar-Condicionado Split e Inverter</div>
+        <div class="service">Climatização Comercial e Industrial</div>
+        <div class="service">Manutenção Preventiva e Corretiva</div>
+        <div class="service">Limpeza e Higienização de Equipamentos</div>
+    </div>
+</section>
+
+<section id="sobre">
+    <h2>Quem Somos</h2>
+    <p>A ALPE.ar condicionado & climatização é especializada em oferecer soluções completas para climatização de ambientes, garantindo conforto térmico, eficiência energética e instalação segura. Atuamos com equipe qualificada e compromisso com a satisfação do cliente.</p>
+</section>
+
+<section id="depoimentos">
+    <h2>Depoimentos</h2>
+    <p>“Serviço rápido, de qualidade e preço justo. Recomendo!” — João S.</p>
+    <p>“A instalação ficou perfeita e o atendimento foi excelente.” — Maria P.</p>
+</section>
+
+<section id="contato">
+    <h2>Fale Conosco</h2>
+    <div class="contact">
+        <div class="contact-info">
+            <p><strong>Telefone:</strong> (xx) xxxx-xxxx</p>
+            <p><strong>E-mail:</strong> contato@alpeclimatizacao.com</p>
+        </div>
+        <form>
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 ALPE.ar condicionado & climatização - Todos os direitos reservados</p>
+</footer>
+
+<!-- Botão WhatsApp -->
+<a href="https://wa.me/5599999999999?text=Olá!%20Quero%20um%20orçamento%20de%20climatização." target="_blank" class="whatsapp-btn">💬</a>
+
+</body>
+</html> 
